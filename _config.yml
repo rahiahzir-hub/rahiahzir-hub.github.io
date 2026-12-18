@@ -1,0 +1,8 @@
+title: "Personal Knowledge Hub"
+description: "Learning notes, practical guides, professional work, and project insights."
+url: "https://rahiahzir-hub.github.io"
+baseurl: ""
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-feed
